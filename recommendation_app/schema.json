@@ -1,0 +1,7210 @@
+{
+    "SequelizeMeta": [
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "realweddings": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".realweddings_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "date",
+            "type": "DATE",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "venues",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "story",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "events",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendors",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "gallery",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "highlights",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "credits",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "featured",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'pending'::enum_realweddings_status"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "request_pricings": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".request_pricings_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendorId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "firstName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "lastName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "eventDate",
+            "type": "DATE",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "quote",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "planType",
+            "type": "VARCHAR(7)",
+            "nullable": false,
+            "default": "'free'::\"enum_request_pricings_planType\""
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(13)",
+            "nullable": false,
+            "default": "'pending'::enum_request_pricings_status"
+        },
+        {
+            "name": "paymentStatus",
+            "type": "VARCHAR(7)",
+            "nullable": false,
+            "default": "'pending'::\"enum_request_pricings_paymentStatus\""
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "guests": [
+        {
+            "name": "id",
+            "type": "BIGINT",
+            "nullable": false,
+            "default": "nextval('\"public\".guests_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "firstName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "lastName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "rsvpStatus",
+            "type": "VARCHAR(13)",
+            "nullable": true,
+            "default": "'pending'::\"enum_guests_rsvpStatus\""
+        },
+        {
+            "name": "group",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "mealPreference",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "plusOneAllowed",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "plusOneName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "notes",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "invitations": [
+        {
+            "name": "id",
+            "type": "BIGINT",
+            "nullable": false,
+            "default": "nextval('\"public\".invitations_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "guestId",
+            "type": "BIGINT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": true,
+            "default": "'sent'::enum_invitations_status"
+        },
+        {
+            "name": "sentAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "respondedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "real_wedding_details": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".real_wedding_details_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "wedding_date",
+            "type": "DATE",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "venues",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_bio",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom_name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom_bio",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "story",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "events",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendors",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cover_photo",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "highlight_photos",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "all_photos",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "themes",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_outfit",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom_outfit",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "special_moments",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "photographer",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "makeup",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "decor",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "additional_credits",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'pending'::enum_real_wedding_details_status"
+        },
+        {
+            "name": "featured",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "user_email",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "cultures",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "real_wedding_cultures": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".real_wedding_cultures_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": true,
+            "default": "'active'::enum_real_wedding_cultures_status"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "Budgets": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"Budgets_id_seq\"'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subcategory",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(10)",
+            "nullable": true,
+            "default": "'Planned'::\"enum_Budgets_status\""
+        },
+        {
+            "name": "rating",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "pricing",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "note",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "product_detailed_categories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".product_detailed_categories_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "BYTEA",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image_type",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "user_interactions": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_interactions_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "item_type",
+            "type": "VARCHAR(50)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "item_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "interaction_type",
+            "type": "VARCHAR(20)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timestamp",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "products": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".products_id_seq'::regclass)"
+        },
+        {
+            "name": "product_category",
+            "type": "VARCHAR(8)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "product_detailed_category_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "product_name",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "brand_name",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "price",
+            "type": "NUMERIC(10, 2)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "product_real_image",
+            "type": "BYTEA",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "product_real_image_type",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "product_colors",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "popular_venues": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".popular_venues_id_seq'::regclass)"
+        },
+        {
+            "name": "data",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        }
+    ],
+    "InspirationTeasers": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"InspirationTeasers_id_seq\"'::regclass)"
+        },
+        {
+            "name": "data",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "desc",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        }
+    ],
+    "PlanPerfectDay": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"PlanPerfectDay_id_seq\"'::regclass)"
+        },
+        {
+            "name": "data",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "img",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "desc",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        }
+    ],
+    "blogs": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".blogs_id_seq'::regclass)"
+        },
+        {
+            "name": "data",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "excerpt",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        }
+    ],
+    "Heroes": [
+        {
+            "name": "id",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "reset_passwords": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".reset_passwords_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "resetPasswordToken",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "resetPasswordExpires",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "isUsed",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "einvite": [
+        {
+            "name": "id",
+            "type": "BIGINT",
+            "nullable": false,
+            "default": "nextval('\"public\".einvite_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "card_type",
+            "type": "TEXT",
+            "nullable": false,
+            "default": "'Wedding E-Invitations'::text"
+        },
+        {
+            "name": "thumbnail_url",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "background_url",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "label",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "default_text",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "x",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "y",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "font_size",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "color",
+            "type": "VARCHAR(9)",
+            "nullable": false,
+            "default": "'#000000'::character varying"
+        },
+        {
+            "name": "font_family",
+            "type": "TEXT",
+            "nullable": false,
+            "default": "'Arial'::text"
+        },
+        {
+            "name": "position",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "deleted_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "navbars": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".navbars_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "url",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "is_deleted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "hero_sections": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".hero_sections_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "navbar_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "is_deleted",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "vendor_types": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendor_types_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "hero_image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "checklists": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".checklists_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "period",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(9)",
+            "nullable": false,
+            "default": "'pending'::checklist_status_enum"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "vendor_inbox": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendor_inbox_id_seq'::regclass)"
+        },
+        {
+            "name": "vendor_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "request_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "is_read",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "is_archived",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "vendors_categories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendors_categories_id_seq'::regclass)"
+        },
+        {
+            "name": "section",
+            "type": "VARCHAR(7)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "vendor_subcategories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendor_subcategories_id_seq'::regclass)"
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "business_claims": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".business_claims_id_seq'::regclass)"
+        },
+        {
+            "name": "businessName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "registered_address",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "phone_number",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email_address",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "website",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "registration_number",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "claimant_full_name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "claimant_role",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "claimant_mobile",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "claimant_email",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "aadhar_card",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "pan_card",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "shop_license",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "udyam_certificate",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "gst_certificate",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "other_registration",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "address_proof",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "business_photo",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "business_description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "facebook_link",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "instagram_link",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "linkedin_link",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "additional_documents",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "contact_method",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "agreed",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "date_signed",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": false,
+            "default": "'pending'::enum_business_claims_status"
+        },
+        {
+            "name": "vendor_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_data_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rejection_reason",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "processed_by",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "processed_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "Bookings": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"Bookings_id_seq\"'::regclass)"
+        },
+        {
+            "name": "requestId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendorId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "plan",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "paymentStatus",
+            "type": "VARCHAR(7)",
+            "nullable": true,
+            "default": "'pending'::\"enum_Bookings_paymentStatus\""
+        },
+        {
+            "name": "bookingStatus",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'confirmed'::\"enum_Bookings_bookingStatus\""
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "wishlistdetails": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".wishlistdetails_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "note",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "pricing",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(10)",
+            "nullable": true,
+            "default": "'Evaluating'::enum_wishlistdetails_status"
+        },
+        {
+            "name": "rating",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "demo": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".demo_id_seq'::regclass)"
+        },
+        {
+            "name": "vendorName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "userName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "eventDate",
+            "type": "DATE",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": false,
+            "default": "'pending'::enum_demo_status"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "RequestReplies": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"RequestReplies_id_seq\"'::regclass)"
+        },
+        {
+            "name": "requestId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "senderId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'message'::\"enum_RequestReplies_type\""
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "quotation",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "quotations": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".quotations_id_seq'::regclass)"
+        },
+        {
+            "name": "requestId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendorId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "venueId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "items",
+            "type": "JSONB",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "total",
+            "type": "NUMERIC",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": true,
+            "default": "'sent'::enum_quotations_status"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "Blogs": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"Blogs_id_seq\"'::regclass)"
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(4)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "heroTitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "heroSubtitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "postTitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "postCategory",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "postDescription",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "postTags",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'draft'::\"enum_Blogs_status\""
+        },
+        {
+            "name": "images",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "sub_vendors": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".sub_vendors_id_seq'::regclass)"
+        },
+        {
+            "name": "category_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'draft'::character varying"
+        },
+        {
+            "name": "vendor_type",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'vendor'::character varying"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "tagline",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "rating",
+            "type": "NUMERIC(2, 1)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "reviews_count",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "badges",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "media",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "contact",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "location",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "starting_price",
+            "type": "NUMERIC(12, 2)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "price_unit",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "price_range",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "currency",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'INR'::character varying"
+        },
+        {
+            "name": "deals",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "packages",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "capacity_min",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "capacity_max",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rooms",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "car_parking",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "hall_types_note",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "indoor_outdoor",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "alcohol_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "dj_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "catering_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "deco_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timing_open",
+            "type": "TIME",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timing_close",
+            "type": "TIME",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timing_last_entry",
+            "type": "TIME",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "cancellation_policy",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "refund_policy",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "payment_terms",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "tnc",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "blackout_dates",
+            "type": "ARRAY",
+            "nullable": false,
+            "default": "ARRAY[]::timestamp with time zone[]"
+        },
+        {
+            "name": "available_slots",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "primary_cta",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'enquire'::character varying"
+        },
+        {
+            "name": "cta_phone",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "cta_url",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "auto_reply",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "is_featured",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "within_24hr_available",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "is_feature_available",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "sort_weight",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "tags",
+            "type": "ARRAY",
+            "nullable": false,
+            "default": "(ARRAY[]::character varying[])::character varying(255)[]"
+        },
+        {
+            "name": "owner_id",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "notes",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "deleted_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendor_user_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "user_vendor_budgets": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_vendor_budgets_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "estimated_budget",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "final_cost",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "paid_amount",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "seating_plan": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".seating_plan_id_seq'::regclass)"
+        },
+        {
+            "name": "guest_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "table_number",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "seat_number",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "wishlist": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".wishlist_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "sub_vendor_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(150)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(30)",
+            "nullable": false,
+            "default": "'Evaluating'::character varying"
+        },
+        {
+            "name": "rating",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "pricing",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(20)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "note",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "DesignStudioBanners": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"DesignStudioBanners_id_seq\"'::regclass)"
+        },
+        {
+            "name": "bgImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "logo",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "mainImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "heading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subheading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "btnName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "btnRedirect",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "notifications": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".notifications_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "module",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": "'general'::character varying"
+        },
+        {
+            "name": "referenceId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "readStatus",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "realWeddingsblogs": [
+        {
+            "name": "id",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "date",
+            "type": "DATE",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "venues",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "story",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "events",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendors",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "gallery",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "highlights",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "credits",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "default": "'Draft'::\"enum_realWeddingsblogs_status\""
+        },
+        {
+            "name": "featured",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "images",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdBy",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "EinviteBanners": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"EinviteBanners_id_seq\"'::regclass)"
+        },
+        {
+            "name": "bgImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "logo",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "mainImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "heading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subheading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "btnName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "btnRedirect",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "RealWeddingPhotosCms": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"RealWeddingPhotosCms_id_seq\"'::regclass)"
+        },
+        {
+            "name": "icon",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "btnName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "redirectUrl",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "images",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "venues_categories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".venues_categories_id_seq'::regclass)"
+        },
+        {
+            "name": "section",
+            "type": "VARCHAR(6)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "sub_venues": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".sub_venues_id_seq'::regclass)"
+        },
+        {
+            "name": "venues_category_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'draft'::character varying"
+        },
+        {
+            "name": "venue_type",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'venue'::character varying"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "tagline",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rating",
+            "type": "NUMERIC(2, 1)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "reviews_count",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "badges",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "media",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "contact",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "location",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "starting_price",
+            "type": "NUMERIC(12, 2)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "price_unit",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "price_range",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "currency",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'INR'::character varying"
+        },
+        {
+            "name": "deals",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "packages",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "capacity_min",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "capacity_max",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rooms",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "car_parking",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "hall_types_note",
+            "type": "TEXT",
+            "nullable": true,
+            "default": "''::text"
+        },
+        {
+            "name": "indoor_outdoor",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "alcohol_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "dj_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "catering_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "deco_policy",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timing_open",
+            "type": "TIME",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timing_close",
+            "type": "TIME",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "timing_last_entry",
+            "type": "TIME",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "cancellation_policy",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "refund_policy",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "payment_terms",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "tnc",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "blackout_dates",
+            "type": "ARRAY",
+            "nullable": false,
+            "default": "ARRAY[]::timestamp with time zone[]"
+        },
+        {
+            "name": "available_slots",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "primary_cta",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": "'enquire'::character varying"
+        },
+        {
+            "name": "cta_phone",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "cta_url",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "auto_reply",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "is_featured",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "within_24hr_available",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "is_feature_available",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "sort_weight",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "tags",
+            "type": "ARRAY",
+            "nullable": false,
+            "default": "(ARRAY[]::character varying[])::character varying(255)[]"
+        },
+        {
+            "name": "owner_id",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "notes",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "deleted_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "payments": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".payments_id_seq'::regclass)"
+        },
+        {
+            "name": "leadId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendorId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "amount",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(7)",
+            "nullable": true,
+            "default": "'created'::enum_payments_status"
+        },
+        {
+            "name": "razorpayOrderId",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "razorpayPaymentId",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "heroes": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".heroes_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "sub_title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cta_text",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cta_link",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "data",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "RealWeddingPhotos": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"RealWeddingPhotos_id_seq\"'::regclass)"
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "isDeleted",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "faqs": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".faqs_id_seq'::regclass)"
+        },
+        {
+            "name": "data",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": " created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "  updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "question",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "answer",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "is_deleted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "navbar_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "makeup_images": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".makeup_images_id_seq'::regclass)"
+        },
+        {
+            "name": "filename",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "content_type",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "size_bytes",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "data",
+            "type": "BYTEA",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "Admins": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"Admins_id_seq\"'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "password",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "role",
+            "type": "VARCHAR(5)",
+            "nullable": true,
+            "default": "'admin'::\"enum_Admins_role\""
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(6)",
+            "nullable": true,
+            "default": "'active'::\"enum_Admins_status\""
+        },
+        {
+            "name": "otp",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "otpExpiresAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "googleId",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "wedding_websites": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".wedding_websites_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "template_id",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "website_url",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "slider_images",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "wedding_date",
+            "type": "DATE",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_data",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "groom_data",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "love_story",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "wedding_party",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "when_where",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "gallery_images",
+            "type": "JSONB",
+            "nullable": true,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "is_published",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "vendor_subcategory_data": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendor_subcategory_data_id_seq'::regclass)"
+        },
+        {
+            "name": "vendor_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "attributes",
+            "type": "JSONB",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "media",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(7)",
+            "nullable": false,
+            "default": "'hide'::enum_vendor_subcategory_data_status"
+        },
+        {
+            "name": "storefront_completion",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "is_embedded",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "false"
+        },
+        {
+            "name": "embedding_error",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "view360_video",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "users": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".users_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "password",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "role",
+            "type": "VARCHAR(6)",
+            "nullable": true,
+            "default": "'user'::enum_users_role"
+        },
+        {
+            "name": "wedding_venue",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "country",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "wedding_date",
+            "type": "DATE",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "google_id",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "otp",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "otp_expire",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "profile_image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cover_image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "password_reset_token",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "password_reset_expires",
+            "type": "BIGINT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "lastActiveAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "wishlist_asked_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "show_wishlist_by_default",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "true"
+        }
+    ],
+    "two_soul_categories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".two_soul_categories_id_seq'::regclass)"
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(5)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "two_souls": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".two_souls_id_seq'::regclass)"
+        },
+        {
+            "name": "category_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "venue_type",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "tagline",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "rating",
+            "type": "NUMERIC(2, 1)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "reviews_count",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "badges",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "media",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "contact",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "location",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "starting_price",
+            "type": "NUMERIC(12, 2)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "price_unit",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "price_range",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "currency",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "deals",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "packages",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "capacity_min",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "capacity_max",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "rooms",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "car_parking",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "hall_types_note",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "indoor_outdoor",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "alcohol_policy",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "dj_policy",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "catering_policy",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "deco_policy",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "timing_open",
+            "type": "TIME",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "timing_close",
+            "type": "TIME",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "timing_last_entry",
+            "type": "TIME",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cancellation_policy",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "refund_policy",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "payment_terms",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "tnc",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "blackout_dates",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "available_slots",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "primary_cta",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cta_phone",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cta_url",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "auto_reply",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "is_featured",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "within_24hr_available",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "is_feature_available",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "sort_weight",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "tags",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "owner_id",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "notes",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "images",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "deleted_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "venues_fetch": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".venues_fetch_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "capacity",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "price",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "rating",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "new_checklists": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".new_checklists_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "text",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "time_period",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'pending'::enum_new_checklists_status"
+        },
+        {
+            "name": "start_date",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "wedding_date",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "days_left",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "photography_categories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".photography_categories_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "photography_type_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "vendors_fetch": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendors_fetch_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "rating",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "price",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "user_interactions_test": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_interactions_test_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "item_type",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "item_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "interaction_type",
+            "type": "VARCHAR(20)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "timestamp",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "user_images": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_images_id_seq'::regclass)"
+        },
+        {
+            "name": "filename",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "content_type",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "size_bytes",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "data",
+            "type": "BYTEA",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "image_type",
+            "type": "VARCHAR(8)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "roles": [
+        {
+            "name": "id",
+            "type": "BIGINT",
+            "nullable": false,
+            "default": "nextval('\"public\".roles_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "chat_sessions": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".chat_sessions_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "session_id",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": "'New Chat'::character varying"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "is_deleted",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        }
+    ],
+    "permissions": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".permissions_id_seq'::regclass)"
+        },
+        {
+            "name": "key",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "role_permissions": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".role_permissions_id_seq'::regclass)"
+        },
+        {
+            "name": "role_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "permission_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "admin_users": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".admin_users_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "mobile",
+            "type": "VARCHAR(20)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "password",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "role_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "premium_packages": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".premium_packages_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(50)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "popular",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "package_features": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".package_features_id_seq'::regclass)"
+        },
+        {
+            "name": "package_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "feature",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "Roles": [
+        {
+            "name": "id",
+            "type": "BIGINT",
+            "nullable": false,
+            "default": "nextval('\"public\".\"Roles_id_seq\"'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "budgets": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".budgets_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "estimated_budget",
+            "type": "DOUBLE PRECISION",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "final_cost",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "paid_amount",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "chat_history": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".chat_history_id_seq'::regclass)"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "is_deleted",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "session_id",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "user_message",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bot_response",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "reviews": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".reviews_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rating_quality",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rating_responsiveness",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rating_professionalism",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rating_value",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "rating_flexibility",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "comment",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "happywedz_helped",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "guest_count",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "spent",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "media",
+            "type": "JSON",
+            "nullable": true,
+            "default": "'[]'::json"
+        },
+        {
+            "name": "vendor_reply",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "vendor_subcategory_data_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "budget_entries": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".budget_entries_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "estimated_budget",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "final_cost",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "paid_amount",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "photography_types": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".photography_types_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "hero_image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "guest_list": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".guest_list_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "group",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(13)",
+            "nullable": false,
+            "default": "'Pending'::guest_list_status_enum"
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(5)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "menu",
+            "type": "VARCHAR(6)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "companions",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "seat_number",
+            "type": "VARCHAR(20)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "groupId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "phone_number",
+            "type": "VARCHAR(15)",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "einvite_cards": [
+        {
+            "name": "id",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "card_type",
+            "type": "VARCHAR(15)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "thumbnail_url",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "background_url",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "editable_fields",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'[]'::jsonb"
+        },
+        {
+            "name": "is_active",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "true"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "is_template",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "default": "true"
+        },
+        {
+            "name": "owner_user_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "original_template_id",
+            "type": "UUID",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "wishlists": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".wishlists_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_services_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "categories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".categories_id_seq'::regclass)"
+        },
+        {
+            "name": "budget_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "subcategories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".subcategories_id_seq'::regclass)"
+        },
+        {
+            "name": "category_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "estimated",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "final",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "paid",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "expenses": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".expenses_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "categoryId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subcategoryId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "estimatedBudget",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "finalCost",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "paid",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "'0'::double precision"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "faqanswers": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".faqanswers_id_seq'::regclass)"
+        },
+        {
+            "name": "vendor_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "faq_question_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "answer",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "photography": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".photography_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(200)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "photography_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "photography_category_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "photographer_name",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city_name",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "tags",
+            "type": "ARRAY",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "likes",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "thumbnails",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "images",
+            "type": "JSON",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": "'active'::character varying"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "card_purchases": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "user_card_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "amount",
+            "type": "NUMERIC(10, 2)",
+            "nullable": false,
+            "default": "299"
+        },
+        {
+            "name": "payment_status",
+            "type": "VARCHAR(9)",
+            "nullable": false,
+            "default": "'pending'::enum_card_purchases_payment_status"
+        },
+        {
+            "name": "transaction_id",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "payment_method",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "payment_gateway_response",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "user_makeup_result_image": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_makeup_result_image_id_seq'::regclass)"
+        },
+        {
+            "name": "result_image_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "result_product_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "WhatCouplesSays": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"WhatCouplesSays_id_seq\"'::regclass)"
+        },
+        {
+            "name": "heading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subHeading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "mainImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "WhatCouplesSaysSections": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"WhatCouplesSaysSections_id_seq\"'::regclass)"
+        },
+        {
+            "name": "mainId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "img",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "stars",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "LoginCms": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"LoginCms_id_seq\"'::regclass)"
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "heading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subheading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "vendors": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendors_id_seq'::regclass)"
+        },
+        {
+            "name": "businessName",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "password",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "firstName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "lastName",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "profileImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "years_in_business",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "state",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "zip",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "website",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "facebook_link",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "instagram_link",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "profile_completed",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": true,
+            "default": "'pending'::enum_vendors_status"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "passwordResetToken",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "passwordResetExpires",
+            "type": "BIGINT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "profileViews",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "lastActiveAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "review_notifications",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "true"
+        }
+    ],
+    "user_cards": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_cards_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "template_card_id",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "customized_data",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "card_status",
+            "type": "VARCHAR(9)",
+            "nullable": false,
+            "default": "'draft'::enum_user_cards_card_status"
+        },
+        {
+            "name": "share_url",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "is_downloaded",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "download_count",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "view_count",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "user_invite_cards": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".user_invite_cards_id_seq'::regclass)"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "template_card_id",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "customized_data",
+            "type": "JSONB",
+            "nullable": false,
+            "default": "'{}'::jsonb"
+        },
+        {
+            "name": "card_status",
+            "type": "VARCHAR(9)",
+            "nullable": false,
+            "default": "'draft'::enum_user_invite_cards_card_status"
+        },
+        {
+            "name": "share_url",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "is_downloaded",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "download_count",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "view_count",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "home_hero_section": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".home_hero_section_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "subtitle",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "typewriter_words",
+            "type": "JSON",
+            "nullable": false,
+            "default": "'[]'::json"
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "carousel_images",
+            "type": "JSON",
+            "nullable": false,
+            "default": "'[]'::json"
+        },
+        {
+            "name": "is_active",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "true"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "ContactForms": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"ContactForms_id_seq\"'::regclass)"
+        },
+        {
+            "name": "firstName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "lastName",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "phone",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(9)",
+            "nullable": true,
+            "default": "'pending'::\"enum_ContactForms_status\""
+        },
+        {
+            "name": "adminReply",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "conversations": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".conversations_id_seq'::regclass)"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "vendorId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "requestId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "lastMessageAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "lastMessagePreview",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "userUnreadCount",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "vendorUnreadCount",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "isArchivedByUser",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "isArchivedByVendor",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "Messages": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"Messages_id_seq\"'::regclass)"
+        },
+        {
+            "name": "conversationId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "senderId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "senderType",
+            "type": "VARCHAR(6)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "isRead",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "readAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "messages": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".messages_id_seq'::regclass)"
+        },
+        {
+            "name": "senderId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "receiverId",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "module",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": "'general'::character varying"
+        },
+        {
+            "name": "referenceId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "read_status",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "conversationId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "senderType",
+            "type": "VARCHAR(20)",
+            "nullable": false,
+            "default": "'user'::character varying"
+        },
+        {
+            "name": "isRead",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "readAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "receiverType",
+            "type": "VARCHAR(10)",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "product_category": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".product_category_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(50)",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "items": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".items_id_seq'::regclass)"
+        },
+        {
+            "name": "category_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "item_type",
+            "type": "VARCHAR(50)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "brand",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "color",
+            "type": "VARCHAR(50)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "image_url",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "price",
+            "type": "NUMERIC(10, 2)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ],
+    "tryon_sessions": [
+        {
+            "name": "id",
+            "type": "UUID",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "item_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "input_image_url",
+            "type": "TEXT",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "result_image_url",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(20)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "error_message",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "completed_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "real_weddings": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".real_weddings_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "wedding_date",
+            "type": "DATE",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "venues",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_bio",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom_name",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom_bio",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "story",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "events",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "vendors",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cover_photo",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "highlight_photos",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "all_photos",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "themes",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "cultures",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "bride_outfit",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "groom_outfit",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "special_moments",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "photographer",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "makeup",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "decor",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "additional_credits",
+            "type": "JSONB",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "default": "'pending'::enum_real_weddings_status"
+        },
+        {
+            "name": "featured",
+            "type": "BOOLEAN",
+            "nullable": true,
+            "default": "false"
+        },
+        {
+            "name": "user_id",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "user_email",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "SignUpCms": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".\"SignUpCms_id_seq\"'::regclass)"
+        },
+        {
+            "name": "image",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "heading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "subheading",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "now()"
+        }
+    ],
+    "blogcategories": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".blogcategories_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "slug",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "type",
+            "type": "VARCHAR(18)",
+            "nullable": false,
+            "default": "'browse_by_category'::enum_blogcategories_type"
+        },
+        {
+            "name": "displayOrder",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(8)",
+            "nullable": false,
+            "default": "'active'::enum_blogcategories_status"
+        },
+        {
+            "name": "searchCount",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "viewCount",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "createdDate",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedDate",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        }
+    ],
+    "vendor_type": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendor_type_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(150)",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "blogdtails": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".blogdtails_id_seq'::regclass)"
+        },
+        {
+            "name": "title",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "images",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "author",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "authorImage",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "category",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "tags",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "status",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": "'Published'::character varying"
+        },
+        {
+            "name": "readTime",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "views",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "likes",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "createdDate",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updatedDate",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "shortDescription",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "fullDescription",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "categoryId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "searchCount",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "0"
+        }
+    ],
+    "vendor_subcategory": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendor_subcategory_id_seq'::regclass)"
+        },
+        {
+            "name": "vendor_type_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(150)",
+            "nullable": false,
+            "default": null
+        }
+    ],
+    "groups": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".groups_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "description",
+            "type": "VARCHAR(255)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "updated_at",
+            "type": "TIMESTAMP",
+            "nullable": false,
+            "default": "CURRENT_TIMESTAMP"
+        },
+        {
+            "name": "createdAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "updatedAt",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        },
+        {
+            "name": "userId",
+            "type": "INTEGER",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "vendors_subcategory_data": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".vendors_subcategory_data_id_seq'::regclass)"
+        },
+        {
+            "name": "vendor_subcategory_id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "data",
+            "type": "TEXT",
+            "nullable": true,
+            "default": null
+        }
+    ],
+    "userfetch": [
+        {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "default": "nextval('\"public\".userfetch_id_seq'::regclass)"
+        },
+        {
+            "name": "name",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "email",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "password",
+            "type": "VARCHAR(100)",
+            "nullable": false,
+            "default": null
+        },
+        {
+            "name": "city",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "default": null
+        },
+        {
+            "name": "overall_budget",
+            "type": "DOUBLE PRECISION",
+            "nullable": true,
+            "default": "0"
+        },
+        {
+            "name": "created_at",
+            "type": "TIMESTAMP",
+            "nullable": true,
+            "default": "now()"
+        }
+    ]
+}
